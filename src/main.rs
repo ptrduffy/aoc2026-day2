@@ -12,6 +12,8 @@ fn main() {
 
     //println!("Program is at {:p}" , &program);
 
+    println!("Part 2 result is: {}", 6 * program.len() - 5);
+
     let result = solve(&program);
 
     println!("Part 1 result is: {result}")

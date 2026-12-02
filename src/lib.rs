@@ -1,8 +1,5 @@
 
 
-
-
-
 pub fn solve(program: &str) -> usize {
 
     let waypoints = String::from("roygbv");
